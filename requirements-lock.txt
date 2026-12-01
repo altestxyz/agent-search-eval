@@ -1,0 +1,9 @@
+# Package versions the checks were run with before release (November 30, 2026).
+#   Python 3.10: scripts/verify_post.py, scripts/coverage_rule.py and scripts/demo.py
+#   Python 3.13: the same three, plus the 164 tests
+# The tokenizer library (extra "tokens") is not pinned here because it was not part of those runs.
+numpy==2.2.6; python_version < "3.13"
+pandas==2.3.3; python_version < "3.13"
+numpy==2.5.3; python_version >= "3.13"
+pandas==3.0.5; python_version >= "3.13"
+pytest==9.1.1

@@ -1,0 +1,255 @@
+{
+  "plan_version": "A2",
+  "stage": "A: design freeze, before any data",
+  "title": "When should an AI agent search again?",
+  "corpus": {
+    "decision": "llama.cpp / ggml v1.0.0 (tag v1.0.0, commit b1b770d90d94cad9e9ea5b993bdbc383a522fb28, 2026-11-13), MIT license",
+    "reason": "Microsoft Agent Framework docs could not be pinned to a commit: the public docs repo holds only docfx.json under agent-framework/ at its 2026-10-30 commit, and its LICENSE file (MIT) disagrees with its ThirdPartyNotices (CC BY 4.0).",
+    "token_ceiling_qwen": 29000,
+    "subset_and_previous_version_chosen_at": "checkpoint 3",
+    "published": "fetch and build scripts only, never the corpus text"
+  },
+  "groups": {
+    "frontier": [
+      "F1",
+      "F2",
+      "F3"
+    ],
+    "local": [
+      "L1"
+    ]
+  },
+  "models_intended": {
+    "F1": "Claude Opus 5.5",
+    "F2": "Gemini 4 Argon",
+    "F3": "GPT-5.6 Terra",
+    "L1": "Qwen3.5 9B, Ollama, thinking off (optional P1 run)",
+    "L1_fallback": "Qwen2.5-Coder 14B, only if the 9B fails the smoke test, decided before held-out results are seen",
+    "ids_and_prices_pinned_at": "stage B"
+  },
+  "route": {
+    "frontier": "Kaggle model proxy, quota only, no direct API spend",
+    "local": "Ollama on a Kaggle GPU notebook",
+    "cost_reporting": "list-price equivalents with the price date, not money spent"
+  },
+  "stages": {
+    "P0": "three main strategies, side results, three hosted models",
+    "P1": "optional local run; never in the headline, the rules or the three-model average; left out if not run or incomplete; reported whatever the result if completed"
+  },
+  "arms": {
+    "stuff": "All docs: every document in the prompt, no search",
+    "once": "Search once: search with the original question, then answer",
+    "agent": "Agent: answer at the first search the checker calls enough, else after search 3",
+    "random": "side: the agent's mix of 1, 2 and 3 searches handed out by chance (expected value)",
+    "twice": "side: always two searches",
+    "always3": "side: always three searches",
+    "score_trigger": "exploratory: second search when the top score of search 1 is under a cutoff tuned on dev",
+    "ceiling": "side: correct if any of the three search answers is correct; uses the key",
+    "closed": "No docs: check of prior knowledge"
+  },
+  "main_arms": [
+    "stuff",
+    "once",
+    "agent"
+  ],
+  "derivation": {
+    "method": "every question runs once per model through three searches, two checker calls, three answers, all docs and no docs; every strategy picks among the stored answers (ase/arms.py)",
+    "checker_output": "a verdict and a new query, always, even when the verdict is enough",
+    "evidence_cap": "an answer sees at most 6 passages; after more searches results are mixed by turns",
+    "labels": "every passage names its document and version",
+    "cost_accounting": "only the calls a product would make: agent stopping at 1 is 1 check and 1 answer; at 2 or 3 it is 2 checks and 1 answer; always twice is 1 check and 1 answer"
+  },
+  "categories": {
+    "first_search_sufficient": {
+      "dev": 20,
+      "heldout": 40
+    },
+    "needs_reformulation": {
+      "dev": 16,
+      "heldout": 34
+    },
+    "multi_hop": {
+      "dev": 17,
+      "heldout": 33
+    },
+    "version_conflict": {
+      "dev": 17,
+      "heldout": 33
+    },
+    "unanswerable": {
+      "dev": 10,
+      "heldout": 20
+    }
+  },
+  "split": {
+    "dev": 80,
+    "heldout": 160,
+    "lookalike_pairs_min_share": 0.3,
+    "pair_members_share_split": true,
+    "heldout_run_count": 1
+  },
+  "authorship": {
+    "writer": "a non-frontier model first, tried on 10 practice questions; if 3 or more are bad, Claude; one writer produces the final set",
+    "auditor": "Gemini audits all 240, answering before it sees the key; never the writer",
+    "author": "resolves every disagreement and spot checks about 20 agreed questions, 4 per category, answering first",
+    "label": "keys are reported as model-audited; shared model families are stated in the results"
+  },
+  "answer_format": {
+    "fields": [
+      "action",
+      "answer",
+      "version",
+      "evidence_ids"
+    ],
+    "actions": [
+      "answer",
+      "abstain"
+    ],
+    "grader": "script only, no model judge",
+    "strict": "every required fact present and the right action",
+    "lenient": "required facts present, extra text tolerated, right action"
+  },
+  "grading": {
+    "strict": "one JSON object with exactly the four fields (one code fence ignored); right action; every required fact in an accepted wording; nothing in the answer but those wordings, the word and, spaces and punctuation; right version where the key names one; an abstention has an empty answer",
+    "lenient": "right action, every required fact and the right version; extra text tolerated",
+    "unreadable": "wrong under both",
+    "confident_wrong": "answered, but wrong facts or version, or answered an unanswerable question, judged leniently; no confidence is measured"
+  },
+  "statistics": {
+    "unit": "question; look-alike pairs are resampled together; pooled results use the per-question mean over models",
+    "bootstrap_resamples": 10000,
+    "ci_level": 0.95,
+    "bootstrap_seed": 20261124,
+    "bar_points": 5.0,
+    "margin_points": 5.0,
+    "headline_score": "strict",
+    "sensitivity_score": "lenient",
+    "pooled_questions": "only questions every model in the group finished",
+    "min_heldout_questions_for_confirmatory": 100
+  },
+  "verdicts": {
+    "gain": {
+      "supported": "gain at least 5 points and the 95 percent interval excludes zero",
+      "not supported": "top of the interval below 5 points",
+      "inconclusive": "everything else"
+    },
+    "margin": {
+      "within margin": "bottom of the interval above minus 5 points",
+      "behind": "top of the interval below minus 5 points",
+      "inconclusive": "everything else"
+    }
+  },
+  "comparisons": [
+    {
+      "id": "P1",
+      "a": "agent",
+      "b": "once",
+      "kind": "gain"
+    },
+    {
+      "id": "P2",
+      "a": "agent",
+      "b": "stuff",
+      "kind": "margin"
+    },
+    {
+      "id": "P3",
+      "a": "once",
+      "b": "stuff",
+      "kind": "margin"
+    }
+  ],
+  "eligibility": {
+    "agent": {
+      "cost_max_multiple_of_once": 2.5,
+      "p95_max_multiple_of_once": 3.0
+    },
+    "stuff": {
+      "p95_max_multiple_of_once": 3.0
+    }
+  },
+  "eligibility_notes": "cost is uncached cost per question averaged over the P0 models; slow-case wait is the 95th percentile of each model, then averaged. All docs has no fixed cost multiple; its multiple is stated with any recommendation. All docs is always tested.",
+  "decision_rules": {
+    "status": "agreed by the author on 2026-11-26, with the eligibility limits; later changes are exploratory",
+    "apply": "in order, stop at the first match",
+    "rules": [
+      "fewer than 100 test questions: no recommendation",
+      "agent eligible, supported gain over once, within margin of all docs, and cheaper than all docs: Agent",
+      "once behind all docs, all docs eligible, and either agent not eligible or all docs within margin of agent: All docs",
+      "once within margin of all docs, all docs eligible, cheaper than once and within margin of once: All docs",
+      "once within margin of all docs: Search once",
+      "anything else: No firm winner"
+    ],
+    "warning": "if All docs or Agent is recommended and its confident wrong rate is higher than search once's, say so with both rates; the winner does not change",
+    "cached_check": "apply the same rules to the cached cost estimate and say if the winner differs; the uncached result decides",
+    "note": "rule 4 cannot fire on uncached cost unless all docs sends fewer tokens than one search; it matters for the cached check"
+  },
+  "cached_cost_assumption": "for each model and prompt prefix the first request writes the cache and every later request reads it (100 percent hits, a best case). The reusable prefix is the instructions, plus the documents for all docs; its share of the input tokens is estimated with the local tokenizer. Provider minimum cache sizes and cache lifetimes are ignored. Says nothing about waiting time.",
+  "sampling": {
+    "hosted": "provider default temperature and no seed unless set per model in config; the settings are logged and frozen at stage B",
+    "local": "temperature 0 with a fixed seed"
+  },
+  "exploratory": [
+    "every per-model result",
+    "every per-category result",
+    "lenient scoring",
+    "the score trigger",
+    "questions the no-docs pass already answers",
+    "any comparison not listed above"
+  ],
+  "measures": [
+    "strict and lenient accuracy",
+    "answer precision and share of unreadable replies",
+    "share declined, precision and recall of declining, refusals on answerable questions",
+    "confident wrong rate",
+    "rescues and regressions against search once",
+    "precision and recall of enough at the first two checks (answerable questions, exact passages, any listed set), the share of those stops whose answer was right, and unanswerable questions separately",
+    "needed passages pushed out by a later search",
+    "cost per question, uncached and cached estimate",
+    "median and 95th percentile seconds, from per-call response times without rate-limit waits"
+  ],
+  "fail_fast": {
+    "status": "agreed by the author on 2026-11-26",
+    "preflight": "no model calls: packages, credentials, model ids, prices, local model present, documents, question file, passage labels",
+    "one_call": "reply arrives, format readable, token counts present, else a failing exit code",
+    "smoke_questions_per_category": 3,
+    "smoke_max_unreadable_per_model": 2,
+    "stop_after_unreadable_in_a_row": 8,
+    "spend_limit": "config limits.spend_cap_usd; the run stops resumably",
+    "retrieval_check": "no model calls: share of dev questions whose evidence is in search 1, by category",
+    "stops": "technical faults only, never wrong answers; resumable; a fix after the freeze is a recorded deviation",
+    "cost_projection": "after the smoke test and after the first practice round, from measured token counts"
+  },
+  "limits": {
+    "searches": 3,
+    "infrastructure_retries": 3,
+    "format_failures": "count as wrong and are not retried"
+  },
+  "stopping_rules": {
+    "round_size_questions": 10,
+    "order": "fixed random order stratified by category, seeded, set at stage B",
+    "quota": "every model in a group finishes a round before the next round starts; when any model hits its quota the whole group pauses and the same run resumes after the quota resets; no stored call is made again; if a run is ended before it is complete, only rounds every model finished are analysed and no new questions are drawn",
+    "sessions": "a run may span several sessions, merged by model, question and step; if two sessions made the same call the earlier one is kept and the case is reported",
+    "ending_early": "decided and recorded with its reason before any held-out result is scored",
+    "heldout_rerun": "never; an interrupted run resumes by run id",
+    "model_substitution": "none after stage B; an unavailable model is reported and dropped",
+    "below_minimum": "fewer than 100 held-out questions in a group makes that group's results exploratory"
+  },
+  "tuned_on_dev_only": [
+    "retriever and chunking",
+    "passages per search and evidence cap",
+    "answer and checker prompts",
+    "retrieval score statistic and cutoff",
+    "max output tokens and local context window"
+  ],
+  "frozen_at_stage_B": [
+    "model ids, pin date and prices with date",
+    "corpus snapshot hash and chunk index hash",
+    "question ids, split and run order",
+    "gold-answer file hash (file stays private)",
+    "prompt hashes",
+    "all tuned parameters and tau",
+    "random seeds"
+  ],
+  "stretch": "later: query rewriting, accumulating passages, more than three searches, larger document sets"
+}

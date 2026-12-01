@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+title: "agent-search-eval: should a question-answering agent search again?"
+message: "If you use this code or these results, please cite this repository."
+type: software
+authors:
+  - name: "The agent-search-eval authors"
+version: "1.0"
+date-released: "2026-12-01"
+license: MIT
+repository-code: "https://github.com/altestxyz/agent-search-eval"
+abstract: >-
+  Code, frozen test plan and results comparing single-search, multi-search and all-documents setups
+  on 160 questions about llama.cpp documentation with three models. Code is under the MIT license;
+  results, documentation and the plan are under CC BY 4.0.

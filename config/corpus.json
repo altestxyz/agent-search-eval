@@ -1,0 +1,102 @@
+{
+  "_note": "The subset (include lists) and the previous version are chosen at checkpoint 3, after `python3 -m ase corpus measure`.",
+  "token_ceiling": 29000,
+  "tokenizer": {"repo": "Qwen/Qwen2.5-Coder-7B-Instruct", "revision": "main", "file": "tokenizer.json"},
+  "sources": [
+    {
+      "name": "llama.cpp",
+      "version": "v1.0.0",
+      "repo": "https://github.com/ggml-org/llama.cpp",
+      "tag": "v1.0.0",
+      "commit": "b1b770d90d94cad9e9ea5b993bdbc383a522fb28",
+      "include": ["README.md", "ci/README-MUSA.md", "docs/backend/CANN.md", "docs/backend/snapdragon/linux.md", "docs/backend/snapdragon/windows.md", "docs/backend/zDNN.md", "docs/build-s390x.md", "docs/build.md", "docs/speculative.md", "tests/fusion/README.md", "tools/imatrix/README.md", "tools/mtmd/README-dev.md", "tools/server/README.md", "tools/server/tests/README.md", "tools/tts/README.md"],
+      "sections": {
+        "ci/README-MUSA.md": [
+          "Running MUSA CI in a Docker Container > 3. Start a Docker container and run the CI:"
+        ],
+        "docs/backend/CANN.md": [
+          "llama.cpp for CANN > Linux > III. Run the inference"
+        ],
+        "docs/backend/snapdragon/linux.md": [
+          "Snapdragon-based Linux devices"
+        ],
+        "docs/backend/snapdragon/windows.md": [
+          "Snapdragon-based Windows devices > Tool Dependencies"
+        ],
+        "docs/backend/zDNN.md": [
+          "llama.cpp for IBM zDNN Accelerator",
+          "llama.cpp for IBM zDNN Accelerator > 1. Install zDNN Library",
+          "llama.cpp for IBM zDNN Accelerator > 1. Install zDNN Library > Install using apt",
+          "llama.cpp for IBM zDNN Accelerator > 1. Install zDNN Library > Install using yum",
+          "llama.cpp for IBM zDNN Accelerator > 1. Install zDNN Library > Install from source"
+        ],
+        "docs/build-s390x.md": [
+          "Build llama.cpp locally (for s390x) > Appendix B: SIMD Support Matrix"
+        ],
+        "docs/build.md": [
+          "Build llama.cpp locally > MUSA > Compilation > Override Compute Capability Specifications"
+        ],
+        "docs/speculative.md": [
+          "Speculative Decoding > Implementations > DSpark (`draft-dspark`)"
+        ],
+        "tests/fusion/README.md": [
+          "Fusion baselines > Validate"
+        ],
+        "tools/server/README.md": [
+          "LLaMA.cpp HTTP Server > Usage > MCP servers",
+          "LLaMA.cpp HTTP Server > Quick Start > Windows",
+          "LLaMA.cpp HTTP Server > Using with CURL",
+          "LLaMA.cpp HTTP Server > API Endpoints > POST `/reranking`: Rerank documents according to a given query",
+          "LLaMA.cpp HTTP Server > Anthropic-compatible API Endpoints > POST `/v1/messages`: Anthropic-compatible Messages API",
+          "LLaMA.cpp HTTP Server > Using multiple models > POST `/models`: Download new model"
+        ]
+      }
+    },
+    {
+      "name": "llama.cpp",
+      "version": "v0.5.0",
+      "repo": "https://github.com/ggml-org/llama.cpp",
+      "tag": "v0.5.0",
+      "commit": "7fe450e19305b828c199d602c23a8337aaa1f03b",
+      "include": ["README.md", "ci/README-MUSA.md", "docs/backend/CANN.md", "docs/backend/snapdragon/linux.md", "docs/backend/snapdragon/windows.md", "docs/backend/zDNN.md", "docs/build-s390x.md", "docs/build.md", "docs/speculative.md", "tests/fusion/README.md", "tools/imatrix/README.md", "tools/mtmd/README-dev.md", "tools/server/README.md", "tools/server/tests/README.md", "tools/tts/README.md"],
+      "sections": {
+        "ci/README-MUSA.md": [
+          "Running MUSA CI in a Docker Container > 3. Start a Docker container and run the CI:"
+        ],
+        "docs/backend/CANN.md": [
+          "llama.cpp for CANN > Linux > III. Run the inference"
+        ],
+        "docs/backend/snapdragon/linux.md": [
+          "Snapdragon-based Linux devices"
+        ],
+        "docs/backend/snapdragon/windows.md": [
+          "Snapdragon-based Windows devices > Tool Dependencies"
+        ],
+        "docs/backend/zDNN.md": [
+          "llama.cpp for IBM zDNN Accelerator",
+          "llama.cpp for IBM zDNN Accelerator > 1. Install zDNN Library"
+        ],
+        "docs/build-s390x.md": [
+          "Build llama.cpp locally (for s390x) > Appendix B: SIMD Support Matrix"
+        ],
+        "docs/build.md": [
+          "Build llama.cpp locally > MUSA > Compilation > Override Compute Capability Specifications"
+        ],
+        "docs/speculative.md": [
+          "Speculative Decoding > Implementations > DSpark (`draft-dspark`)"
+        ],
+        "tests/fusion/README.md": [
+          "Fusion baselines > Validate"
+        ],
+        "tools/server/README.md": [
+          "LLaMA.cpp HTTP Server > Usage > MCP servers",
+          "LLaMA.cpp HTTP Server > Quick Start > Windows",
+          "LLaMA.cpp HTTP Server > Using with CURL",
+          "LLaMA.cpp HTTP Server > API Endpoints > POST `/reranking`: Rerank documents according to a given query",
+          "LLaMA.cpp HTTP Server > Anthropic-compatible API Endpoints > POST `/v1/messages`: Anthropic-compatible Messages API",
+          "LLaMA.cpp HTTP Server > Using multiple models > POST `/models`: Download new model"
+        ]
+      }
+    }
+  ]
+}

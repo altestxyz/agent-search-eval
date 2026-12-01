@@ -1,0 +1,614 @@
+{
+  "arms": {
+    "lenient": {
+      "agent": {
+        "accuracy": 93.95833333333333,
+        "answer_precision": 0.9848866498740554,
+        "confident_wrong_rate": 0.0125,
+        "decline_precision": 0.7317073170731707,
+        "decline_recall": 1.0,
+        "declined_share": 0.17083333333333334,
+        "mean_searches": 1.5458333333333334,
+        "median_seconds": 5.321906676666496,
+        "net": 27.333333333333332,
+        "p95_seconds": 9.489973541666435,
+        "refusals_on_answerable": 0.05238095238095238,
+        "regressions": 0.0,
+        "rescues": 27.333333333333332,
+        "unreadable_share": 0.0020833333333333333,
+        "usd_per_extra_correct": 0.07225792682926829,
+        "usd_per_question": 0.021886970833333335,
+        "usd_per_question_cached": 0.020551892657201608
+      },
+      "always3": {
+        "accuracy": 93.75,
+        "answer_precision": 0.982367758186398,
+        "confident_wrong_rate": 0.014583333333333334,
+        "decline_precision": 0.7228915662650602,
+        "decline_recall": 1.0,
+        "declined_share": 0.17291666666666666,
+        "mean_searches": 3.0,
+        "median_seconds": 7.192199167333304,
+        "net": 27.0,
+        "p95_seconds": 11.267338418666668,
+        "refusals_on_answerable": 0.05476190476190476,
+        "regressions": 0.0,
+        "rescues": 27.0,
+        "unreadable_share": 0.0,
+        "usd_per_extra_correct": 0.10515051851851853,
+        "usd_per_question": 0.027287058333333336,
+        "usd_per_question_cached": 0.025692146878005365
+      },
+      "ceiling": {
+        "accuracy": 94.16666666666667
+      },
+      "closed": {
+        "accuracy": 21.041666666666668,
+        "answer_precision": 0.3701923076923077,
+        "confident_wrong_rate": 0.27291666666666664,
+        "decline_precision": 0.08823529411764706,
+        "decline_recall": 0.4,
+        "declined_share": 0.5666666666666667,
+        "mean_searches": 0.0,
+        "median_seconds": 3.3826324423333745,
+        "net": -89.33333333333334,
+        "p95_seconds": 7.228588191000047,
+        "refusals_on_answerable": 0.5904761904761905,
+        "regressions": 100.66666666666667,
+        "rescues": 11.333333333333334,
+        "unreadable_share": 0.0,
+        "usd_per_extra_correct": null,
+        "usd_per_question": 0.00366045,
+        "usd_per_question_cached": 0.0030921812146896305
+      },
+      "once": {
+        "accuracy": 76.875,
+        "answer_precision": 0.9626168224299065,
+        "confident_wrong_rate": 0.025,
+        "decline_precision": 0.379746835443038,
+        "decline_recall": 1.0,
+        "declined_share": 0.32916666666666666,
+        "mean_searches": 1.0,
+        "median_seconds": 2.3511208366666474,
+        "net": 0.0,
+        "p95_seconds": 3.8541792263332204,
+        "refusals_on_answerable": 0.23333333333333334,
+        "regressions": 0.0,
+        "rescues": 0.0,
+        "unreadable_share": 0.0020833333333333333,
+        "usd_per_extra_correct": null,
+        "usd_per_question": 0.009542908333333332,
+        "usd_per_question_cached": 0.008753852537891125
+      },
+      "random": {
+        "accuracy": 82.68619791666666,
+        "answer_precision": 0.922951926539431,
+        "confident_wrong_rate": 0.021315104166666668,
+        "decline_precision": 0.4537505317389044,
+        "decline_recall": 1.0,
+        "declined_share": 0.2754817708333333,
+        "mean_searches": 1.5458333333333334,
+        "median_seconds": 2.831708507666614,
+        "net": 9.297916666666666,
+        "p95_seconds": 8.520436321666693,
+        "refusals_on_answerable": 0.17197916666666668,
+        "regressions": 0.052083333333333336,
+        "rescues": 9.35,
+        "unreadable_share": 0.0013411458333333335,
+        "usd_per_extra_correct": 0.08175765494062306,
+        "usd_per_question": 0.014294007473958335,
+        "usd_per_question_cached": 0.013288765902411782
+      },
+      "score_trigger": {
+        "accuracy": 89.58333333333334,
+        "answer_precision": 0.9685863874345549,
+        "confident_wrong_rate": 0.025,
+        "decline_precision": 0.6122448979591837,
+        "decline_recall": 1.0,
+        "declined_share": 0.20416666666666666,
+        "mean_searches": 1.54375,
+        "median_seconds": 3.8768932356667847,
+        "net": 20.333333333333336,
+        "p95_seconds": 6.702616252666758,
+        "refusals_on_answerable": 0.09047619047619047,
+        "regressions": 0.3333333333333333,
+        "rescues": 20.666666666666668,
+        "unreadable_share": 0.0,
+        "usd_per_extra_correct": 0.038744459016393444,
+        "usd_per_question": 0.014466683333333334,
+        "usd_per_question_cached": 0.013458945827411754
+      },
+      "stuff": {
+        "accuracy": 98.54166666666667,
+        "answer_precision": 0.9856801909307876,
+        "confident_wrong_rate": 0.0125,
+        "decline_precision": 0.9836065573770492,
+        "decline_recall": 1.0,
+        "declined_share": 0.12708333333333333,
+        "mean_searches": 0.0,
+        "median_seconds": 2.742576409999932,
+        "net": 34.666666666666664,
+        "p95_seconds": 4.0184772236664985,
+        "refusals_on_answerable": 0.002380952380952381,
+        "regressions": 1.3333333333333333,
+        "rescues": 36.0,
+        "unreadable_share": 0.0,
+        "usd_per_extra_correct": 0.5041228461538462,
+        "usd_per_question": 0.11876952500000001,
+        "usd_per_question_cached": 0.009000582899467896
+      },
+      "twice": {
+        "accuracy": 92.70833333333334,
+        "answer_precision": 0.9821428571428571,
+        "confident_wrong_rate": 0.014583333333333334,
+        "decline_precision": 0.6818181818181818,
+        "decline_recall": 1.0,
+        "declined_share": 0.18333333333333332,
+        "mean_searches": 2.0,
+        "median_seconds": 4.7012381069998055,
+        "net": 25.333333333333336,
+        "p95_seconds": 7.056360009666757,
+        "refusals_on_answerable": 0.06666666666666667,
+        "regressions": 0.3333333333333333,
+        "rescues": 25.666666666666668,
+        "unreadable_share": 0.0,
+        "usd_per_extra_correct": 0.05587565789473683,
+        "usd_per_question": 0.018389887499999997,
+        "usd_per_question_cached": 0.017197893732918985
+      }
+    },
+    "strict": {
+      "agent": {
+        "accuracy": 81.875,
+        "answer_precision": 0.8387909319899244,
+        "confident_wrong_rate": 0.0125,
+        "decline_precision": 0.7317073170731707,
+        "decline_recall": 1.0,
+        "declined_share": 0.17083333333333334,
+        "mean_searches": 1.5458333333333334,
+        "median_seconds": 5.321906676666496,
+        "net": 24.333333333333336,
+        "p95_seconds": 9.489973541666435,
+        "refusals_on_answerable": 0.05238095238095238,
+        "regressions": 0.3333333333333333,
+        "rescues": 24.666666666666668,
+        "unreadable_share": 0.0020833333333333333,
+        "usd_per_extra_correct": 0.08116643835616438,
+        "usd_per_question": 0.021886970833333335,
+        "usd_per_question_cached": 0.020551892657201608
+      },
+      "always3": {
+        "accuracy": 81.45833333333333,
+        "answer_precision": 0.8337531486146096,
+        "confident_wrong_rate": 0.014583333333333334,
+        "decline_precision": 0.7228915662650602,
+        "decline_recall": 1.0,
+        "declined_share": 0.17291666666666666,
+        "mean_searches": 3.0,
+        "median_seconds": 7.192199167333304,
+        "net": 23.666666666666668,
+        "p95_seconds": 11.267338418666668,
+        "refusals_on_answerable": 0.05476190476190476,
+        "regressions": 2.0,
+        "rescues": 25.666666666666668,
+        "unreadable_share": 0.0,
+        "usd_per_extra_correct": 0.11996045070422537,
+        "usd_per_question": 0.027287058333333336,
+        "usd_per_question_cached": 0.025692146878005365
+      },
+      "ceiling": {
+        "accuracy": 83.33333333333334
+      },
+      "closed": {
+        "accuracy": 17.708333333333336,
+        "answer_precision": 0.2932692307692308,
+        "confident_wrong_rate": 0.27291666666666664,
+        "decline_precision": 0.08823529411764706,
+        "decline_recall": 0.4,
+        "declined_share": 0.5666666666666667,
+        "mean_searches": 0.0,
+        "median_seconds": 3.3826324423333745,
+        "net": -78.33333333333333,
+        "p95_seconds": 7.228588191000047,
+        "refusals_on_answerable": 0.5904761904761905,
+        "regressions": 87.33333333333333,
+        "rescues": 9.0,
+        "unreadable_share": 0.0,
+        "usd_per_extra_correct": null,
+        "usd_per_question": 0.00366045,
+        "usd_per_question_cached": 0.0030921812146896305
+      },
+      "once": {
+        "accuracy": 66.66666666666666,
+        "answer_precision": 0.8099688473520249,
+        "confident_wrong_rate": 0.025,
+        "decline_precision": 0.379746835443038,
+        "decline_recall": 1.0,
+        "declined_share": 0.32916666666666666,
+        "mean_searches": 1.0,
+        "median_seconds": 2.3511208366666474,
+        "net": 0.0,
+        "p95_seconds": 3.8541792263332204,
+        "refusals_on_answerable": 0.23333333333333334,
+        "regressions": 0.0,
+        "rescues": 0.0,
+        "unreadable_share": 0.0020833333333333333,
+        "usd_per_extra_correct": null,
+        "usd_per_question": 0.009542908333333332,
+        "usd_per_question_cached": 0.008753852537891125
+      },
+      "random": {
+        "accuracy": 71.68229166666666,
+        "answer_precision": 0.7756949945984875,
+        "confident_wrong_rate": 0.021315104166666668,
+        "decline_precision": 0.4537505317389044,
+        "decline_recall": 1.0,
+        "declined_share": 0.2754817708333333,
+        "mean_searches": 1.5458333333333334,
+        "median_seconds": 2.831708507666614,
+        "net": 8.025,
+        "p95_seconds": 8.520436321666693,
+        "refusals_on_answerable": 0.17197916666666668,
+        "regressions": 0.7208333333333333,
+        "rescues": 8.745833333333334,
+        "unreadable_share": 0.0013411458333333335,
+        "usd_per_extra_correct": 0.0947259641744549,
+        "usd_per_question": 0.014294007473958335,
+        "usd_per_question_cached": 0.013288765902411782
+      },
+      "score_trigger": {
+        "accuracy": 77.29166666666667,
+        "answer_precision": 0.8141361256544503,
+        "confident_wrong_rate": 0.025,
+        "decline_precision": 0.6122448979591837,
+        "decline_recall": 1.0,
+        "declined_share": 0.20416666666666666,
+        "mean_searches": 1.54375,
+        "median_seconds": 3.8768932356667847,
+        "net": 17.0,
+        "p95_seconds": 6.702616252666758,
+        "refusals_on_answerable": 0.09047619047619047,
+        "regressions": 1.0,
+        "rescues": 18.0,
+        "unreadable_share": 0.0,
+        "usd_per_extra_correct": 0.04634141176470589,
+        "usd_per_question": 0.014466683333333334,
+        "usd_per_question_cached": 0.013458945827411754
+      },
+      "stuff": {
+        "accuracy": 86.25,
+        "answer_precision": 0.8448687350835322,
+        "confident_wrong_rate": 0.0125,
+        "decline_precision": 0.9836065573770492,
+        "decline_recall": 1.0,
+        "declined_share": 0.12708333333333333,
+        "mean_searches": 0.0,
+        "median_seconds": 2.742576409999932,
+        "net": 31.333333333333332,
+        "p95_seconds": 4.0184772236664985,
+        "refusals_on_answerable": 0.002380952380952381,
+        "regressions": 2.6666666666666665,
+        "rescues": 34.0,
+        "unreadable_share": 0.0,
+        "usd_per_extra_correct": 0.5577529361702128,
+        "usd_per_question": 0.11876952500000001,
+        "usd_per_question_cached": 0.009000582899467896
+      },
+      "twice": {
+        "accuracy": 80.20833333333334,
+        "answer_precision": 0.8290816326530612,
+        "confident_wrong_rate": 0.014583333333333334,
+        "decline_precision": 0.6818181818181818,
+        "decline_recall": 1.0,
+        "declined_share": 0.18333333333333332,
+        "mean_searches": 2.0,
+        "median_seconds": 4.7012381069998055,
+        "net": 21.666666666666668,
+        "p95_seconds": 7.056360009666757,
+        "refusals_on_answerable": 0.06666666666666667,
+        "regressions": 2.0,
+        "rescues": 23.666666666666668,
+        "unreadable_share": 0.0,
+        "usd_per_extra_correct": 0.06533153846153845,
+        "usd_per_question": 0.018389887499999997,
+        "usd_per_question_cached": 0.017197893732918985
+      }
+    }
+  },
+  "breakdowns": {
+    "per_category": {
+      "first_search_sufficient": {
+        "accuracy": {
+          "agent": 82.5,
+          "once": 82.5,
+          "stuff": 83.33333333333334
+        },
+        "agent_minus_once": {
+          "a": "agent",
+          "b": "once",
+          "difference": 0.0,
+          "high": 0.0,
+          "kind": "gain",
+          "low": 0.0,
+          "on_the_bar": false,
+          "questions": 40,
+          "verdict": "not supported"
+        },
+        "questions": 40
+      },
+      "multi_hop": {
+        "accuracy": {
+          "agent": 71.71717171717171,
+          "once": 53.535353535353536,
+          "stuff": 74.74747474747475
+        },
+        "agent_minus_once": {
+          "a": "agent",
+          "b": "once",
+          "difference": 18.181818181818183,
+          "high": 30.3921568627451,
+          "kind": "gain",
+          "low": 6.666666666666665,
+          "on_the_bar": false,
+          "questions": 33,
+          "verdict": "supported"
+        },
+        "questions": 33
+      },
+      "needs_reformulation": {
+        "accuracy": {
+          "agent": 69.6078431372549,
+          "once": 16.666666666666664,
+          "stuff": 85.29411764705883
+        },
+        "agent_minus_once": {
+          "a": "agent",
+          "b": "once",
+          "difference": 52.94117647058824,
+          "high": 64.81481481481482,
+          "kind": "gain",
+          "low": 40.86021505376343,
+          "on_the_bar": false,
+          "questions": 34,
+          "verdict": "supported"
+        },
+        "questions": 34
+      },
+      "unanswerable": {
+        "accuracy": {
+          "agent": 100.0,
+          "once": 100.0,
+          "stuff": 100.0
+        },
+        "agent_minus_once": {
+          "a": "agent",
+          "b": "once",
+          "difference": 0.0,
+          "high": 0.0,
+          "kind": "gain",
+          "low": 0.0,
+          "on_the_bar": false,
+          "questions": 20,
+          "verdict": "not supported"
+        },
+        "questions": 20
+      },
+      "version_conflict": {
+        "accuracy": {
+          "agent": 92.92929292929293,
+          "once": 91.91919191919192,
+          "stuff": 93.93939393939394
+        },
+        "agent_minus_once": {
+          "a": "agent",
+          "b": "once",
+          "difference": 1.01010101010101,
+          "high": 3.125,
+          "kind": "gain",
+          "low": 0.0,
+          "on_the_bar": false,
+          "questions": 33,
+          "verdict": "not supported"
+        },
+        "questions": 33
+      }
+    },
+    "per_model": {
+      "F1": {
+        "accuracy": {
+          "agent": 75.625,
+          "once": 60.62499999999999,
+          "stuff": 78.75
+        },
+        "agent_minus_once": {
+          "a": "agent",
+          "b": "once",
+          "difference": 15.0,
+          "high": 20.732282558674633,
+          "kind": "gain",
+          "low": 9.615384615384617,
+          "on_the_bar": false,
+          "questions": 160,
+          "verdict": "supported"
+        },
+        "questions": 160
+      },
+      "F2": {
+        "accuracy": {
+          "agent": 91.875,
+          "once": 72.5,
+          "stuff": 92.5
+        },
+        "agent_minus_once": {
+          "a": "agent",
+          "b": "once",
+          "difference": 19.375,
+          "high": 26.060606060606062,
+          "kind": "gain",
+          "low": 13.043478260869565,
+          "on_the_bar": false,
+          "questions": 160,
+          "verdict": "supported"
+        },
+        "questions": 160
+      },
+      "F3": {
+        "accuracy": {
+          "agent": 78.125,
+          "once": 66.875,
+          "stuff": 87.5
+        },
+        "agent_minus_once": {
+          "a": "agent",
+          "b": "once",
+          "difference": 11.25,
+          "high": 16.25,
+          "kind": "gain",
+          "low": 6.586629372833283,
+          "on_the_bar": false,
+          "questions": 160,
+          "verdict": "supported"
+        },
+        "questions": 160
+      }
+    },
+    "without_closed_book_answers": {
+      "accuracy": {
+        "agent": 79.57957957957959,
+        "once": 63.96396396396396,
+        "stuff": 83.78378378378379
+      },
+      "agent_minus_once": {
+        "a": "agent",
+        "b": "once",
+        "difference": 15.615615615615614,
+        "high": 22.124017748692395,
+        "kind": "gain",
+        "low": 9.523809523809526,
+        "on_the_bar": false,
+        "questions": 111,
+        "verdict": "supported"
+      },
+      "questions": 111
+    }
+  },
+  "calls_made_twice": 0,
+  "comparisons": [
+    {
+      "a": "agent",
+      "b": "once",
+      "difference": 15.208333333333332,
+      "high": 20.335702033815235,
+      "id": "P1",
+      "kind": "gain",
+      "lenient": {
+        "a": "agent",
+        "b": "once",
+        "difference": 17.083333333333332,
+        "high": 22.708565552016978,
+        "kind": "gain",
+        "low": 11.594202898550723,
+        "on_the_bar": false,
+        "questions": 160,
+        "verdict": "supported"
+      },
+      "low": 10.224948875255624,
+      "on_the_bar": false,
+      "questions": 160,
+      "status": "confirmatory",
+      "verdict": "supported"
+    },
+    {
+      "a": "agent",
+      "b": "stuff",
+      "difference": -4.375,
+      "high": -1.3242854653189295,
+      "id": "P2",
+      "kind": "margin",
+      "lenient": {
+        "a": "agent",
+        "b": "stuff",
+        "difference": -4.583333333333333,
+        "high": -1.9867549668874174,
+        "kind": "margin",
+        "low": -7.4074074074074066,
+        "questions": 160,
+        "verdict": "inconclusive"
+      },
+      "low": -7.575984394846669,
+      "questions": 160,
+      "reverse": "within margin",
+      "status": "confirmatory",
+      "verdict": "inconclusive"
+    },
+    {
+      "a": "once",
+      "b": "stuff",
+      "difference": -19.58333333333333,
+      "high": -13.572854291417165,
+      "id": "P3",
+      "kind": "margin",
+      "lenient": {
+        "a": "once",
+        "b": "stuff",
+        "difference": -21.666666666666664,
+        "high": -15.098039215686276,
+        "kind": "margin",
+        "low": -28.481108553893364,
+        "questions": 160,
+        "verdict": "behind"
+      },
+      "low": -25.90233545647559,
+      "questions": 160,
+      "reverse": "within margin",
+      "status": "confirmatory",
+      "verdict": "behind"
+    }
+  ],
+  "decision": {
+    "cached_estimate": {
+      "differs": false,
+      "rule": 3,
+      "winner": "All docs"
+    },
+    "rule": 3,
+    "warning": null,
+    "winner": "All docs"
+  },
+  "design_hash": "7dcf4419a06ac5c01beca24896f471176341da5f638e0f478b047b8297a538cf",
+  "eligibility": {
+    "agent": {
+      "cost_ratio": 2.2935325446732264,
+      "eligible": true,
+      "p95_ratio": 2.4622553815939128
+    },
+    "stuff": {
+      "cost_ratio": 12.445841545510675,
+      "eligible": true,
+      "p95_ratio": 1.0426285306637355
+    }
+  },
+  "group": "frontier",
+  "lost_passages": {
+    "search_2": 0.007142857142857143,
+    "search_3": 0.009523809523809525
+  },
+  "missing_models": [],
+  "models": [
+    "F1",
+    "F2",
+    "F3"
+  ],
+  "questions": 160,
+  "run_id": "held-frontier",
+  "split": "heldout",
+  "stage_b_hash": "fc0996b87a90a14fcb4e37e1dee570a4f889a7926c2ea45d78938179681de92c",
+  "stopping": {
+    "answer_right_when_stopped": 0.8278335724533716,
+    "checks": 840,
+    "precision_of_enough": 0.9827833572453372,
+    "recall_of_enough": 0.9941944847605225,
+    "unanswerable_said_enough": 0.0
+  },
+  "tau": "28.260190050941468"
+}

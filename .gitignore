@@ -1,0 +1,28 @@
+# Credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+kaggle.json
+access_token
+
+# Private study files: questions, answer keys, document text and raw model replies
+data/
+runs/
+gold/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+build/
+dist/
+*.egg-info/
+
+# Local
+*.log
+.DS_Store

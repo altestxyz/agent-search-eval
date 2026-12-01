@@ -1,0 +1,22 @@
+{
+  "design_hash": "7dcf4419a06ac5c01beca24896f471176341da5f638e0f478b047b8297a538cf",
+  "files": {
+    "ase/arms.py": {
+      "method": "source-no-comments",
+      "sha256": "b2e70103436681575ff4239a237ab8c1258185831087a04445b75c030b3e3482"
+    },
+    "ase/stats.py": {
+      "method": "source-no-comments",
+      "sha256": "58170868af95465e8682b4f9172ca253fa1b0fe2b84126394ce58eb7ac7fe508"
+    },
+    "plan/plan.json": {
+      "method": "canonical-json",
+      "sha256": "9a38268eea29a2886d541cedc93c30ea85c20ab1057a7c4df7df976be527233d"
+    }
+  },
+  "note": "A hash shows content, not date. The date of the freeze comes from the notebook run history.",
+  "python": "3.11.14",
+  "recorded_at_utc": "2026-11-27T19:12:57+00:00",
+  "stage": "A",
+  "status": "frozen"
+}
